@@ -1,72 +1,235 @@
+# 👋 Hi, I'm Jean Lionel Nininahazwe
 
-
-# Jean Lionel Nininahazwe 👨‍💻
-
-Full Stack Developer specializing in Backend Development with extensive experience in Healthcare Information Systems and Telecommunications.
+### 🚀 Founder & CEO of Advanced IT and Research Burundi
+### 💻 Full Stack Developer | Odoo ERP Trainer | Health Information Systems Expert | IT Consultant
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=Jean-Lionel)
 
-## Technical Expertise 🛠️
-- 💻 **Backend Development**: PHP, Laravel, RESTful APIs
-- 📊 **Data Analysis**: Google Data Studio, Power BI (in progress)
-- 📑 **Microsoft Excel**: VBA Scripting Expert & Trainer
-- 🏥 **Healthcare Systems**: DHIS2, OpenClinic
-- 🔄 **API Integration**: Specialized in creating scripts for system integration and API communication
-
-## Professional Experience 💼
-- 🏥 Healthcare Information Systems Specialist
-- 📱 Former Telecommunications Expert at ECONET WIRELESS BURUNDI
-- 👨‍🏫 Technical Trainer specializing in VBA and Excel automation
-
-## Core Competencies 🎯
-- 🏗️ Backend Architecture Design
-- 🔗 Healthcare Systems Integration
-- 📈 Data Analytics and Visualization
-- 🔌 API Development and Integration
-- 📚 Technical Training and Mentoring
-
-Currently expanding expertise in Business Intelligence tools while continuing to develop innovative healthcare IT solutions.
-
-### Let's Connect! 🤝
-- 💬 Open to collaboration on healthcare technology projects and data analysis initiatives
-- 📫 Available for consulting and technical training opportunities
-- 🌐 Building the future of healthcare technology, one line of code at a time
-- ⚡ Fun fact: Passionate about transforming healthcare through technology
+I am a passionate IT professional from Burundi with extensive experience in software engineering, ERP implementation, healthcare information systems, business digital transformation, and technical training. I enjoy building scalable solutions that help organizations improve efficiency through technology.
 
 ---
-🔍 *Currently exploring new opportunities and innovative projects in healthcare IT*
 
-### Connect with me:
+# 🌍 About Me
 
+- 🚀 Founder & CEO of **Advanced IT and Research Burundi**
+- 💼 ERP Consultant & Odoo Trainer (Odoo Community & Enterprise)
+- 👨‍🏫 Professional Trainer in:
+  - Odoo ERP
+  - Microsoft Office Suite (Excel, Word, PowerPoint, Access)
+  - Advanced Excel & VBA Automation
+  - Computer Networking
+  - Linux Server Administration
+- 🏥 Health Information Systems Specialist
+- 🌐 API Integration & Digital Transformation Consultant
+- ☁️ Cloud & DevOps Enthusiast
 
-[<img align="left" alt="codeSTACKr | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="codeSTACKr | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="codeSTACKr | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="codeSTACKr | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-
-<br />
-
-### Languages and Tools:
-
-[<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />][webdevplaylist]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][webdevplaylist]
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />][webdevplaylist]
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />]
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />][webdevplaylist]
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][webdevplaylist]
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />][webdevplaylist]
-[<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />][cssplaylist]
-[<img align="left" alt="Gatsby" width="26px" src="https://raw.githubusercontent.com/github/explore/e94815998e4e0713912fed477a1f346ec04c3da2/topics/gatsby/gatsby.png" />][webdevplaylist]
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />][webdevplaylist]
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />][webdevplaylist]
-[<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />][webdevplaylist]
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />][webdevplaylist]
-[<img align="left" alt="Deno" width="26px" src="https://raw.githubusercontent.com/github/explore/361e2821e2dea67711cde99c9c40ed357061cf27/topics/deno/deno.png" />][webdevplaylist]
-<br />
-<br />
 ---
 
-### 📺 Latest YouTube Videos
+# 🛠 Technical Skills
+
+## 💻 Programming
+
+- PHP
+- Laravel
+- JavaScript
+- Vue.js
+- Ionic
+- HTML5
+- CSS3
+- Bootstrap
+- SQL
+- REST APIs
+
+## 🗄 Databases
+
+- MySQL
+- PostgreSQL
+- MariaDB
+
+## ☁️ DevOps & Servers
+
+- Ubuntu Linux
+- Docker
+- Nginx
+- Apache
+- Git
+- GitHub
+- cPanel
+- WHM
+- SSL Configuration
+
+## 📊 Data & BI
+
+- Microsoft Excel
+- VBA
+- Power BI
+- Google Looker Studio
+- Tableau
+
+---
+
+# 🏢 ERP & Business Systems
+
+- Odoo ERP (Implementation, Customization & Training)
+- CRM
+- Sales
+- Purchase
+- Inventory
+- Accounting
+- Manufacturing
+- POS
+- HR
+- Payroll
+
+---
+
+# 🏥 Healthcare Information Systems
+
+I have worked extensively on digital health projects, including:
+
+- DHIS2
+- OpenClinic GA
+- ICD-11 Integration
+- WHO APIs
+- FHIR APIs
+- OpenHIM
+- Health Management Information Systems (HMIS)
+- Medical Data Interoperability
+- Healthcare API Integration
+- Disease Classification Systems
+- Electronic Medical Records (EMR)
+
+---
+
+# 🔗 API & Systems Integration
+
+Experienced in integrating enterprise systems with:
+
+- REST APIs
+- FHIR APIs
+- ICD-11 API
+- DHIS2 APIs
+- Payment Gateways
+- Government Platforms
+- ERP Systems
+- Third-party Business Applications
+
+---
+
+# 🌐 Networking & Infrastructure
+
+- Network Design
+- Router & Switch Configuration
+- LAN/WAN Deployment
+- Mikrotik
+- Network Troubleshooting
+- Server Installation
+- Virtualization
+- Cloud Infrastructure
+
+---
+
+# 👨‍🏫 Training & Consulting
+
+I regularly deliver professional training on:
+
+- Odoo ERP
+- Microsoft Excel
+- Microsoft Office
+- VBA Programming
+- Laravel Development
+- PHP Programming
+- Database Design
+- Networking
+- Linux Administration
+- Digital Transformation
+- Health Information Systems
+
+---
+
+# 💼 Professional Experience
+
+### 🚀 Founder & CEO
+**Advanced IT and Research Burundi**
+
+- Enterprise Software Development
+- ERP Implementation
+- IT Consulting
+- Cloud Solutions
+- Digital Transformation
+- Business Automation
+
+### 🏥 Health Information Systems Consultant
+
+- DHIS2
+- OpenClinic
+- ICD-11 Integration
+- Health Data Analytics
+- API Development
+- Medical Software Solutions
+
+### 📱 Former Telecommunications Expert
+
+**ECONET Wireless Burundi**
+
+- Technical Support
+- Enterprise Solutions
+- Telecommunications Infrastructure
+
+---
+
+# 🎯 Core Competencies
+
+- ERP Implementation
+- Odoo Functional Consulting
+- Odoo Technical Development
+- Software Architecture
+- Backend Development
+- API Integration
+- Health Information Systems
+- ICD-11 Integration
+- Business Intelligence
+- Data Analytics
+- Technical Training
+- Project Management
+- Digital Transformation
+
+---
+
+# 🚀 Current Focus
+
+- Enterprise ERP Solutions
+- Odoo Development & Training
+- Artificial Intelligence
+- Healthcare Digital Transformation
+- Cloud Infrastructure
+- Business Process Automation
+- Enterprise API Integrations
+
+---
+
+# 📺 Connect With Me
+
+[<img align="left" alt="YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
+[<img align="left" alt="Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
+[<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+
+<br />
+
+---
+
+# 🛠 Languages & Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,vue,js,html,css,bootstrap,nodejs,mysql,postgres,docker,git,github,linux,nginx,apache,vscode,postman" />
+
+</p>
+
+---
+
+# 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
 
@@ -74,40 +237,64 @@ Currently expanding expertise in Business Intelligence tools while continuing to
 
 ---
 
-### 📕 Latest Blog Posts
+# 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 
 <!-- BLOG-POST-LIST:END -->
 
-
 ---
 
 <details>
-  <summary>:zap: Recent GitHub Activity</summary>
-  
+
+<summary>⚡ Recent GitHub Activity</summary>
+
 <!--START_SECTION:activity-->
 
 <!--END_SECTION:activity-->
 
 </details>
 
-<details>
-  <summary>:zap: GitHub Stats</summary>
+---
 
-  <img align="left" alt="codeSTACKr's GitHub Stats" src="https://github-readme-stats.codestackr.vercel.app/api?username=codeSTACKr&show_icons=true&hide_border=true" />
+<details>
+
+<summary>📊 GitHub Stats</summary>
+
+<img src="https://github-readme-stats.vercel.app/api?username=Jean-Lionel&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jean-Lionel&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jean-Lionel&layout=compact&theme=tokyonight&hide_border=true" />
 
 </details>
 
-[course]: http://vsCodeHero.com
+---
+
+## 🤝 Let's Collaborate
+
+I am always interested in collaborating on:
+
+- Enterprise Software Development
+- Odoo ERP Projects
+- Health Information Systems
+- ICD-11 Integration
+- DHIS2 Projects
+- API Development
+- Digital Transformation
+- AI Solutions
+- Cloud Infrastructure
+- Technical Training
+
+📧 Feel free to reach out for consulting, software development, ERP implementation, or professional training.
+
+---
+
+> **"Transforming businesses and healthcare through innovative technology."**
+
 [twitter]: https://twitter.com/nijeanlionel
 [youtube]: https://www.youtube.com/channel/UC4Af5ZsWwe_C3CBtdEtyrmQ
 [instagram]: https://www.instagram.com/nijeanlionel/
 [linkedin]: https://www.linkedin.com/in/jean-lionel-630985ab/
-[webdevplaylist]: https://www.youtube.com/playlist?list=PLkwxH9e_vrAJ0WbEsFA9W3I1W-g_BTsbt
 
-[![I'm developer i have no life](https://github-readme-activity-graph.cyclic.app/graph?username=Jean-Lionel&bg_color=09121a&color=fdfcfd&line=f2f2f2&point=00ff2a&area=true&hide_border=true)](https://github.com/Jean-Lionel/github-readme-activity-graph)
-
-
-</a>
-
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Jean-Lionel&theme=tokyo-night&hide_border=true)](https://github.com/Jean-Lionel)
