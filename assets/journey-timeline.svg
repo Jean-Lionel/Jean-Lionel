@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1204" viewBox="0 0 960 1204" role="img" aria-labelledby="t d">
+<title id="t">Developer Journey 2018 to 2026</title><desc id="d">Career timeline of Jean Lionel Nininahazwe from 2018 to 2026</desc>
+<defs><linearGradient id="spine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dcfff"/><stop offset=".5" stop-color="#9ece6a"/><stop offset="1" stop-color="#ff9e64"/></linearGradient></defs>
+<rect width="960" height="1204" rx="18" fill="#1a1b27"/>
+<text x="480" y="56" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#c0caf5">Developer Journey</text>
+<text x="480" y="84" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#565f89">From foundations to AI-augmented engineering · 2018 → 2026</text>
+<rect x="478" y="114" width="4" height="1034" rx="2" fill="url(#spine)" opacity=".85"/>
+<line x1="440" y1="169" x2="480" y2="169" stroke="#7dcfff" stroke-width="2" opacity=".55"/>
+<rect x="50" y="120" width="390" height="98" rx="12" fill="#24283b" stroke="#7dcfff" stroke-opacity=".45"/>
+<rect x="50" y="134" width="4" height="70" rx="2" fill="#7dcfff"/>
+<text x="72" y="144" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7dcfff">FOUNDATIONS</text>
+<text x="72" y="167" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">The Starting Line</text>
+<text x="72" y="189" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">GitHub account created · September 2018</text>
+<text x="72" y="207" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Programming &amp; IT foundations</text>
+<rect x="444" y="154" width="72" height="30" rx="15" fill="#1a1b27" stroke="#7dcfff" stroke-width="2"/>
+<text x="480" y="175" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7dcfff">2018</text>
+<line x1="480" y1="285" x2="520" y2="285" stroke="#7dcfff" stroke-width="2" opacity=".55"/>
+<rect x="520" y="236" width="390" height="98" rx="12" fill="#24283b" stroke="#7dcfff" stroke-opacity=".45"/>
+<rect x="520" y="250" width="4" height="70" rx="2" fill="#7dcfff"/>
+<text x="542" y="260" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7dcfff">LEARNING</text>
+<text x="542" y="283" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">First Public Code</text>
+<text x="542" y="305" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">First repositories: Git &amp; GitHub practice</text>
+<text x="542" y="323" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">PHP document generation with mPDF</text>
+<rect x="444" y="270" width="72" height="30" rx="15" fill="#1a1b27" stroke="#7dcfff" stroke-width="2"/>
+<text x="480" y="291" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7dcfff">2019</text>
+<line x1="440" y1="401" x2="480" y2="401" stroke="#7aa2f7" stroke-width="2" opacity=".55"/>
+<rect x="50" y="352" width="390" height="98" rx="12" fill="#24283b" stroke="#7aa2f7" stroke-opacity=".45"/>
+<rect x="50" y="366" width="4" height="70" rx="2" fill="#7aa2f7"/>
+<text x="72" y="376" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7aa2f7">WEB DEVELOPMENT</text>
+<text x="72" y="399" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">Laravel, Vue.js &amp; Django</text>
+<text x="72" y="421" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">First Laravel billing &amp; stock applications</text>
+<text x="72" y="439" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">University web-programming projects</text>
+<rect x="444" y="386" width="72" height="30" rx="15" fill="#1a1b27" stroke="#7aa2f7" stroke-width="2"/>
+<text x="480" y="407" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7aa2f7">2020</text>
+<line x1="480" y1="517" x2="520" y2="517" stroke="#7aa2f7" stroke-width="2" opacity=".55"/>
+<rect x="520" y="468" width="390" height="98" rx="12" fill="#24283b" stroke="#7aa2f7" stroke-opacity=".45"/>
+<rect x="520" y="482" width="4" height="70" rx="2" fill="#7aa2f7"/>
+<text x="542" y="492" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#7aa2f7">ENTERPRISE APPS</text>
+<text x="542" y="515" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">Business Systems at Scale</text>
+<text x="542" y="537" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">School, library, payroll, HR &amp; stock systems</text>
+<text x="542" y="555" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Microfinance UI · first hospital system</text>
+<rect x="444" y="502" width="72" height="30" rx="15" fill="#1a1b27" stroke="#7aa2f7" stroke-width="2"/>
+<text x="480" y="523" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#7aa2f7">2021</text>
+<line x1="440" y1="633" x2="480" y2="633" stroke="#bb9af7" stroke-width="2" opacity=".55"/>
+<rect x="50" y="584" width="390" height="98" rx="12" fill="#24283b" stroke="#bb9af7" stroke-opacity=".45"/>
+<rect x="50" y="598" width="4" height="70" rx="2" fill="#bb9af7"/>
+<text x="72" y="608" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#bb9af7">FINTECH · GOVTECH</text>
+<text x="72" y="631" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">Finance &amp; Tax Integration</text>
+<text x="72" y="653" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Microfinance platforms · public-sector portal</text>
+<text x="72" y="671" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">OBR EBMS e-invoicing PHP library</text>
+<rect x="444" y="618" width="72" height="30" rx="15" fill="#1a1b27" stroke="#bb9af7" stroke-width="2"/>
+<text x="480" y="639" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#bb9af7">2022</text>
+<line x1="480" y1="749" x2="520" y2="749" stroke="#9ece6a" stroke-width="2" opacity=".55"/>
+<rect x="520" y="700" width="390" height="98" rx="12" fill="#24283b" stroke="#9ece6a" stroke-opacity=".45"/>
+<rect x="520" y="714" width="4" height="70" rx="2" fill="#9ece6a"/>
+<text x="542" y="724" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#9ece6a">DIGITAL HEALTH</text>
+<text x="542" y="747" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">Health Systems &amp; Mobile</text>
+<text x="542" y="769" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">DHIS2 App Platform · health registries</text>
+<text x="542" y="787" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Flutter apps · transport management</text>
+<rect x="444" y="734" width="72" height="30" rx="15" fill="#1a1b27" stroke="#9ece6a" stroke-width="2"/>
+<text x="480" y="755" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#9ece6a">2023</text>
+<line x1="440" y1="865" x2="480" y2="865" stroke="#e0af68" stroke-width="2" opacity=".55"/>
+<rect x="50" y="816" width="390" height="98" rx="12" fill="#24283b" stroke="#e0af68" stroke-opacity=".45"/>
+<rect x="50" y="830" width="4" height="70" rx="2" fill="#e0af68"/>
+<text x="72" y="840" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#e0af68">PRODUCTS · DEVOPS</text>
+<text x="72" y="863" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">Products, Cloud &amp; DevOps</text>
+<text x="72" y="885" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Advanced Facturation (OBR-integrated)</text>
+<text x="72" y="903" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">CI/CD deploys · Firecracker micro-VM lab</text>
+<rect x="444" y="850" width="72" height="30" rx="15" fill="#1a1b27" stroke="#e0af68" stroke-width="2"/>
+<text x="480" y="871" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e0af68">2024</text>
+<line x1="480" y1="981" x2="520" y2="981" stroke="#f7768e" stroke-width="2" opacity=".55"/>
+<rect x="520" y="932" width="390" height="98" rx="12" fill="#24283b" stroke="#f7768e" stroke-opacity=".45"/>
+<rect x="520" y="946" width="4" height="70" rx="2" fill="#f7768e"/>
+<text x="542" y="956" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#f7768e">AI · SECURITY</text>
+<text x="542" y="979" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">AI, Security &amp; Integration</text>
+<text x="542" y="1001" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">C-DAC India: AI &amp; Cybersecurity programmes</text>
+<text x="542" y="1019" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">WhatsApp API · Oracle→OBR sync · VoIP</text>
+<rect x="444" y="966" width="72" height="30" rx="15" fill="#1a1b27" stroke="#f7768e" stroke-width="2"/>
+<text x="480" y="987" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#f7768e">2025</text>
+<line x1="440" y1="1097" x2="480" y2="1097" stroke="#ff9e64" stroke-width="2" opacity=".55"/>
+<rect x="50" y="1048" width="390" height="98" rx="12" fill="#24283b" stroke="#ff9e64" stroke-opacity=".45"/>
+<rect x="50" y="1062" width="4" height="70" rx="2" fill="#ff9e64"/>
+<text x="72" y="1072" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#ff9e64">AI-AUGMENTED</text>
+<text x="72" y="1095" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#c0caf5">AI-Augmented Engineering</text>
+<text x="72" y="1117" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">AI-assisted workflows on production code</text>
+<text x="72" y="1135" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#a9b1d6">Coding classes · Kotlin · Vue tooling</text>
+<rect x="444" y="1082" width="72" height="30" rx="15" fill="#1a1b27" stroke="#ff9e64" stroke-width="2"/>
+<text x="480" y="1103" text-anchor="middle" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ff9e64">2026</text>
+</svg>
